@@ -1,0 +1,11 @@
+# IronLane Coaching
+> A personal health and performance coaching service for high-achieving professionals and endurance athletes, led by Josh Lane — certified health coach and Ironman triathlete.
+IronLane Coaching builds fully customized training, nutrition, recovery, and sleep plans for busy professionals, executives, and endurance athletes (triathletes, runners, cyclists). Clients communicate via a mobile app, messaging, calls, or in-person sessions. A medically supervised peptide add-on is also available, shipped to the client's door.
+## Key Pages
+- [Home](https://www.ironlanecoaching.com/): Overview of the coaching service and founder.
+- [About Josh Lane](https://www.ironlanecoaching.com/#about): Background of the coach and his qualifications.
+- [Coaching Services](https://www.ironlanecoaching.com/#services): Details on training, nutrition, and recovery coaching.
+- [FAQ](https://www.ironlanecoaching.com/#faq): Common questions about the coaching process.
+- [Contact / Discovery Call](https://www.ironlanecoaching.com/#contact): Schedule a free discovery call via Calendly.
+## Primary CTA
+Join the IronLane Forge — schedule a free discovery call at https://www.ironlanecoaching.com/#contact
